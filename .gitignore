@@ -1,0 +1,25 @@
+# 排除工作区内的个人论文、教材与原始 PDF 文档
+*.docx
+*.doc
+*.pdf
+
+# 排除打包产物、构建缓存与本地运行进度
+*.exe
+*.spec
+build/
+dist/
+quiz_app/build/
+quiz_app/dist/
+progress.json
+quiz_app/data/progress.json
+
+# Python & 工具临时文件
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.mcp-trash/
+.pytest_cache/
+.DS_Store
+Thumbs.db
